@@ -1,0 +1,17 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--gold:#d4af37}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07030a;color:#f6e9ee;font-family:var(--f-taj),var(--f-cairo),sans-serif;overflow-x:hidden;line-height:2}
+.poetic{font-family:var(--f-amiri),serif}
+.head{font-family:var(--f-cairo),sans-serif}
+.glass{background:rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(212,175,55,.25);border-radius:22px}
+.gold{background:linear-gradient(90deg,#f5e08a,#d4af37,#b8892b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{padding:.9rem 2rem;border-radius:999px;border:1px solid var(--gold);background:linear-gradient(135deg,#6b1230,#3a0716);color:#f5e08a;font-weight:700;cursor:pointer;transition:.3s;box-shadow:0 0 25px rgba(212,175,55,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(212,175,55,.5)}
+.star{position:absolute;border-radius:50%;background:#fff;animation:tw 3s infinite ease-in-out}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+@keyframes flick{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.15,.9) rotate(2deg)}}
+.flame{animation:flick .6s infinite;filter:drop-shadow(0 0 8px #ffb703)}
+.sec{position:relative;padding:5rem 1.25rem;max-width:960px;margin:auto}
+.paper{background:#efe0bd;color:#3b2a14;border-radius:10px;box-shadow:inset 0 0 60px rgba(120,80,20,.35),0 10px 40px #0008}
+p{margin:.6rem 0}
